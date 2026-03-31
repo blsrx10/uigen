@@ -1,0 +1,589 @@
+- generic [ref=e2]:
+  - region
+  - generic [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner [ref=e6]:
+      - heading "Navigation Menu" [level=2] [ref=e7]
+      - generic [ref=e8]:
+        - link "Homepage" [ref=e10] [cursor=pointer]:
+          - /url: /
+          - img [ref=e11]
+        - generic [ref=e13]:
+          - navigation "Global" [ref=e16]:
+            - list [ref=e17]:
+              - listitem [ref=e18]:
+                - button "Platform" [ref=e20] [cursor=pointer]:
+                  - text: Platform
+                  - img [ref=e21]
+              - listitem [ref=e23]:
+                - button "Solutions" [ref=e25] [cursor=pointer]:
+                  - text: Solutions
+                  - img [ref=e26]
+              - listitem [ref=e28]:
+                - button "Resources" [ref=e30] [cursor=pointer]:
+                  - text: Resources
+                  - img [ref=e31]
+              - listitem [ref=e33]:
+                - button "Open Source" [ref=e35] [cursor=pointer]:
+                  - text: Open Source
+                  - img [ref=e36]
+              - listitem [ref=e38]:
+                - button "Enterprise" [ref=e40] [cursor=pointer]:
+                  - text: Enterprise
+                  - img [ref=e41]
+              - listitem [ref=e43]:
+                - link "Pricing" [ref=e44] [cursor=pointer]:
+                  - /url: https://github.com/pricing
+                  - generic [ref=e45]: Pricing
+          - generic [ref=e46]:
+            - button "Search or jump to…" [ref=e49] [cursor=pointer]:
+              - img [ref=e51]
+            - link "Sign in" [ref=e54] [cursor=pointer]:
+              - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fmarketplace
+            - link "Sign up" [ref=e55] [cursor=pointer]:
+              - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2Fmarketplace&source=header
+            - button "Appearance settings" [ref=e58] [cursor=pointer]:
+              - img
+  - main [ref=e61]:
+    - generic [ref=e63]:
+      - generic [ref=e71]:
+        - heading "Enhance your workflow with extensions" [level=1] [ref=e72]
+        - paragraph [ref=e73]: Tools from the community and partners to simplify tasks and automate processes
+        - form "Search Marketplace" [ref=e74]:
+          - generic [ref=e75]: Search Marketplace
+          - generic [ref=e77]:
+            - combobox "Search Marketplace" [ref=e81]
+            - button "Search" [ref=e82] [cursor=pointer]:
+              - img [ref=e83]
+      - generic [ref=e88]:
+        - navigation [ref=e92]:
+          - list [ref=e93]:
+            - listitem [ref=e94]:
+              - link "Featured" [ref=e95] [cursor=pointer]:
+                - /url: /marketplace
+                - generic:
+                  - img
+                - generic [ref=e97]: Featured
+            - listitem [ref=e98]:
+              - button "Models" [ref=e99] [cursor=pointer]:
+                - generic:
+                  - img
+                - generic [ref=e100]:
+                  - generic [ref=e101]: Models
+                  - generic:
+                    - img
+            - listitem [ref=e102]:
+              - button "Apps" [ref=e103] [cursor=pointer]:
+                - generic:
+                  - img
+                - generic [ref=e104]:
+                  - generic [ref=e105]: Apps
+                  - generic:
+                    - img
+            - listitem [ref=e106]:
+              - button "Actions" [ref=e107] [cursor=pointer]:
+                - generic:
+                  - img
+                - generic [ref=e108]:
+                  - generic [ref=e109]: Actions
+                  - generic:
+                    - img
+            - listitem [ref=e110]
+            - listitem [ref=e111]:
+              - link "Create a new extension" [ref=e112] [cursor=pointer]:
+                - /url: /marketplace/new
+                - generic:
+                  - img
+                - generic [ref=e114]: Create a new extension
+        - generic [ref=e116]:
+          - heading "Models for your every use case" [level=2] [ref=e117]
+          - text: Try, test, and deploy from a wide range of model types, sizes, and specializations.
+          - generic [ref=e118]:
+            - generic [ref=e119]:
+              - img "OpenAI logo" [ref=e121]
+              - generic [ref=e122]:
+                - heading "OpenAI gpt-5" [level=3] [ref=e123]:
+                  - link "OpenAI gpt-5" [ref=e124] [cursor=pointer]:
+                    - /url: /marketplace/models/azure-openai/gpt-5
+                - paragraph [ref=e125]: by OpenAI
+                - paragraph [ref=e126]: gpt-5 is designed for logic-heavy and multi-step tasks.
+                - generic [ref=e127]: Model
+            - generic [ref=e128]:
+              - img "DeepSeek logo" [ref=e130]
+              - generic [ref=e131]:
+                - heading "DeepSeek-V3-0324" [level=3] [ref=e132]:
+                  - link "DeepSeek-V3-0324" [ref=e133] [cursor=pointer]:
+                    - /url: /marketplace/models/azureml-deepseek/DeepSeek-V3-0324
+                - paragraph [ref=e134]: by DeepSeek
+                - paragraph [ref=e135]: DeepSeek-V3-0324 demonstrates notable improvements over its predecessor, DeepSeek-V3, in several key aspects, including enhanced reasoning, improved function calling, and superior code generation capabilities.
+                - generic [ref=e136]: Model
+            - generic [ref=e137]:
+              - img "Meta logo" [ref=e139]
+              - generic [ref=e140]:
+                - heading "Llama 4 Scout 17B 16E Instruct" [level=3] [ref=e141]:
+                  - link "Llama 4 Scout 17B 16E Instruct" [ref=e142] [cursor=pointer]:
+                    - /url: /marketplace/models/azureml-meta/Llama-4-Scout-17B-16E-Instruct
+                - paragraph [ref=e143]: by Meta
+                - paragraph [ref=e144]: Llama 4 Scout 17B 16E Instruct is great at multi-document summarization, parsing extensive user activity for personalized tasks, and reasoning over vast codebases.
+                - generic [ref=e145]: Model
+          - generic [ref=e146]:
+            - generic [ref=e147]:
+              - img "OpenCode logo" [ref=e149]
+              - generic [ref=e150]:
+                - heading "OpenCode" [level=3] [ref=e151]:
+                  - link "OpenCode" [ref=e152] [cursor=pointer]:
+                    - /url: /marketplace/opencode-copilot
+                - paragraph [ref=e153]: Login to OpenCode through Github Copilot
+                - generic [ref=e154]: App
+            - generic [ref=e155]:
+              - img "Linear logo" [ref=e157]
+              - generic [ref=e158]:
+                - heading "Linear" [level=3] [ref=e159]:
+                  - link "Linear" [ref=e160] [cursor=pointer]:
+                    - /url: /marketplace/linear
+                  - img [ref=e161]
+                - paragraph [ref=e163]: Automate your pull request and commit workflows and keep issues synced both ways
+                - generic [ref=e164]: App
+            - generic [ref=e165]:
+              - img "CodeRabbit logo" [ref=e167]
+              - generic [ref=e168]:
+                - heading "CodeRabbit" [level=3] [ref=e169]:
+                  - link "CodeRabbit" [ref=e170] [cursor=pointer]:
+                    - /url: /marketplace/coderabbitai
+                  - img [ref=e171]
+                - paragraph [ref=e173]: Cut Code Review Time & Bugs in Half
+                - generic [ref=e174]: App
+            - generic [ref=e175]:
+              - img "Google Cloud Build logo" [ref=e177]
+              - generic [ref=e178]:
+                - heading "Google Cloud Build" [level=3] [ref=e179]:
+                  - link "Google Cloud Build" [ref=e180] [cursor=pointer]:
+                    - /url: /marketplace/google-cloud-build
+                - paragraph [ref=e181]: Build, test, & deploy in a fast, consistent, and secure manner
+                - generic [ref=e182]: App
+            - generic [ref=e183]:
+              - img "SonarQube Cloud logo" [ref=e185]
+              - generic [ref=e186]:
+                - heading "SonarQube Cloud" [level=3] [ref=e187]:
+                  - link "SonarQube Cloud" [ref=e188] [cursor=pointer]:
+                    - /url: /marketplace/sonarcloud
+                  - img [ref=e189]
+                - paragraph [ref=e191]: Empowering developers to detect Security Vulnerabilities, Bugs, and Code Smells in pull requests and repositories
+                - generic [ref=e192]: App
+            - generic [ref=e193]:
+              - img "GitGuardian logo" [ref=e195]
+              - generic [ref=e196]:
+                - heading "GitGuardian" [level=3] [ref=e197]:
+                  - link "GitGuardian" [ref=e198] [cursor=pointer]:
+                    - /url: /marketplace/gitguardian
+                  - img [ref=e199]
+                - paragraph [ref=e201]: Secrets Security Platform - The most downloaded GitHub app lets you find and fix hardcoded API keys in code
+                - generic [ref=e202]: App
+          - generic [ref=e203]:
+            - heading "View recommended or recent marketplace listings navigation" [level=2] [ref=e204]
+            - navigation "View recommended or recent marketplace listings" [ref=e205]:
+              - list [ref=e206]:
+                - listitem [ref=e207]:
+                  - button "Recommended" [ref=e208] [cursor=pointer]:
+                    - generic [ref=e209]: Recommended
+                - listitem [ref=e210]:
+                  - button "Recently added" [ref=e211] [cursor=pointer]:
+                    - generic [ref=e212]: Recently added
+          - generic [ref=e213]:
+            - generic [ref=e214]:
+              - img "CircleCI logo" [ref=e216]
+              - generic [ref=e217]:
+                - generic [ref=e218]:
+                  - heading "CircleCI" [level=3] [ref=e219]:
+                    - link "CircleCI" [ref=e220] [cursor=pointer]:
+                      - /url: /marketplace/circleci
+                    - img [ref=e221]
+                  - generic [ref=e223]: App
+                - paragraph [ref=e224]: Automatically build, test, and deploy your project in minutes
+            - generic [ref=e225]:
+              - img "Qlty Cloud logo" [ref=e227]
+              - generic [ref=e228]:
+                - generic [ref=e229]:
+                  - heading "Qlty Cloud" [level=3] [ref=e230]:
+                    - link "Qlty Cloud" [ref=e231] [cursor=pointer]:
+                      - /url: /marketplace/code-climate
+                    - img [ref=e232]
+                  - generic [ref=e234]: App
+                - paragraph [ref=e235]: Code quality and coverage done right
+            - generic [ref=e236]:
+              - img "Imgbot logo" [ref=e238]
+              - generic [ref=e239]:
+                - generic [ref=e240]:
+                  - heading "Imgbot" [level=3] [ref=e241]:
+                    - link "Imgbot" [ref=e242] [cursor=pointer]:
+                      - /url: /marketplace/imgbot
+                    - img [ref=e243]
+                  - generic [ref=e245]: App
+                - paragraph [ref=e246]: A GitHub app that optimizes your images
+            - generic [ref=e247]:
+              - img "CodeFactor logo" [ref=e249]
+              - generic [ref=e250]:
+                - generic [ref=e251]:
+                  - heading "CodeFactor" [level=3] [ref=e252]:
+                    - link "CodeFactor" [ref=e253] [cursor=pointer]:
+                      - /url: /marketplace/codefactor
+                    - img [ref=e254]
+                  - generic [ref=e256]: App
+                - paragraph [ref=e257]: Automated code review for humans and AI
+            - generic [ref=e258]:
+              - img "Rewind Backups for GitHub logo" [ref=e260]
+              - generic [ref=e261]:
+                - generic [ref=e262]:
+                  - heading "Rewind Backups for GitHub" [level=3] [ref=e263]:
+                    - link "Rewind Backups for GitHub" [ref=e264] [cursor=pointer]:
+                      - /url: /marketplace/backhub
+                    - img [ref=e265]
+                  - generic [ref=e267]: App
+                - paragraph [ref=e268]: Automated GitHub backups so you can recover fast, stay compliant, and never lose a line of code
+            - generic [ref=e269]:
+              - img "Azure Pipelines logo" [ref=e271]
+              - generic [ref=e272]:
+                - generic [ref=e273]:
+                  - heading "Azure Pipelines" [level=3] [ref=e274]:
+                    - link "Azure Pipelines" [ref=e275] [cursor=pointer]:
+                      - /url: /marketplace/azure-pipelines
+                    - img [ref=e276]
+                  - generic [ref=e278]: App
+                - paragraph [ref=e279]: Continuously build, test, and deploy to any platform and cloud
+            - generic [ref=e280]:
+              - img "Codacy logo" [ref=e282]
+              - generic [ref=e283]:
+                - generic [ref=e284]:
+                  - heading "Codacy" [level=3] [ref=e285]:
+                    - link "Codacy" [ref=e286] [cursor=pointer]:
+                      - /url: /marketplace/codacy
+                    - img [ref=e287]
+                  - generic [ref=e289]: App
+                - paragraph [ref=e290]: Codacy helps to build effortless code quality and security for developers
+            - generic [ref=e291]:
+              - img "Zenhub logo" [ref=e293]
+              - generic [ref=e294]:
+                - generic [ref=e295]:
+                  - heading "Zenhub" [level=3] [ref=e296]:
+                    - link "Zenhub" [ref=e297] [cursor=pointer]:
+                      - /url: /marketplace/zenhub
+                    - img [ref=e298]
+                  - generic [ref=e300]: App
+                - paragraph [ref=e301]: Project management that's seamlessly integrated with GitHub’s data & interface, builds powerful insights & automates tasks
+            - generic [ref=e302]:
+              - img "Codecov | Code Coverage logo" [ref=e304]
+              - generic [ref=e305]:
+                - generic [ref=e306]:
+                  - heading "Codecov | Code Coverage" [level=3] [ref=e307]:
+                    - link "Codecov | Code Coverage" [ref=e308] [cursor=pointer]:
+                      - /url: /marketplace/codecov
+                    - img [ref=e309]
+                  - generic [ref=e311]: App
+                - paragraph [ref=e312]: Automatic test report merging for all CI and languages into a single code coverage report directly into your pull request
+            - generic [ref=e313]:
+              - img "Zube logo" [ref=e315]
+              - generic [ref=e316]:
+                - generic [ref=e317]:
+                  - heading "Zube" [level=3] [ref=e318]:
+                    - link "Zube" [ref=e319] [cursor=pointer]:
+                      - /url: /marketplace/zube
+                  - generic [ref=e320]: App
+                - paragraph [ref=e321]: An Agile project management tool that seamlessly integrates with GitHub Issues
+            - generic [ref=e322]:
+              - img "Ranger logo" [ref=e324]
+              - generic [ref=e325]:
+                - generic [ref=e326]:
+                  - heading "Ranger" [level=3] [ref=e327]:
+                    - link "Ranger" [ref=e328] [cursor=pointer]:
+                      - /url: /marketplace/ranger
+                    - img [ref=e329]
+                  - generic [ref=e331]: App
+                - paragraph [ref=e332]: A sidekick for repository maintainers
+            - generic [ref=e333]:
+              - img "GuardRails logo" [ref=e335]
+              - generic [ref=e336]:
+                - generic [ref=e337]:
+                  - heading "GuardRails" [level=3] [ref=e338]:
+                    - link "GuardRails" [ref=e339] [cursor=pointer]:
+                      - /url: /marketplace/guardrails
+                    - img [ref=e340]
+                  - generic [ref=e342]: App
+                - paragraph [ref=e343]: GuardRails provides continuous security feedback for modern development teams
+            - generic [ref=e344]:
+              - img "GitLive logo" [ref=e346]
+              - generic [ref=e347]:
+                - generic [ref=e348]:
+                  - heading "GitLive" [level=3] [ref=e349]:
+                    - link "GitLive" [ref=e350] [cursor=pointer]:
+                      - /url: /marketplace/teamhub
+                    - img [ref=e351]
+                  - generic [ref=e353]: App
+                - paragraph [ref=e354]: Accelerate your development team with preemptive merge conflict detection
+            - generic [ref=e355]:
+              - img "DeepSource logo" [ref=e357]
+              - generic [ref=e358]:
+                - generic [ref=e359]:
+                  - heading "DeepSource" [level=3] [ref=e360]:
+                    - link "DeepSource" [ref=e361] [cursor=pointer]:
+                      - /url: /marketplace/deepsource-io
+                    - img [ref=e362]
+                  - generic [ref=e364]: App
+                - paragraph [ref=e365]: AI Code Review Platform
+            - generic [ref=e366]:
+              - img "gitpod.io logo" [ref=e368]
+              - generic [ref=e369]:
+                - generic [ref=e370]:
+                  - heading "gitpod.io" [level=3] [ref=e371]:
+                    - link "gitpod.io" [ref=e372] [cursor=pointer]:
+                      - /url: /marketplace/gitpod-io
+                    - img [ref=e373]
+                  - generic [ref=e375]: App
+                - paragraph [ref=e376]: Always ready to code - Spin up fresh cloud development environments for each task, fully automated, in seconds
+            - generic [ref=e377]:
+              - img "PullApprove v3 logo" [ref=e379]
+              - generic [ref=e380]:
+                - generic [ref=e381]:
+                  - heading "PullApprove v3" [level=3] [ref=e382]:
+                    - link "PullApprove v3" [ref=e383] [cursor=pointer]:
+                      - /url: /marketplace/pullapprove
+                    - img [ref=e384]
+                  - generic [ref=e386]: App
+                - paragraph [ref=e387]: Code review assignment and custom workflows for teams
+            - generic [ref=e388]:
+              - img "Azure Boards logo" [ref=e390]
+              - generic [ref=e391]:
+                - generic [ref=e392]:
+                  - heading "Azure Boards" [level=3] [ref=e393]:
+                    - link "Azure Boards" [ref=e394] [cursor=pointer]:
+                      - /url: /marketplace/azure-boards
+                    - img [ref=e395]
+                  - generic [ref=e397]: App
+                - paragraph [ref=e398]: Connects Azure Boards with GitHub to plan, track, and discuss work across your teams
+            - generic [ref=e399]:
+              - img "Check Run Reporter logo" [ref=e401]
+              - generic [ref=e402]:
+                - generic [ref=e403]:
+                  - heading "Check Run Reporter" [level=3] [ref=e404]:
+                    - link "Check Run Reporter" [ref=e405] [cursor=pointer]:
+                      - /url: /marketplace/check-run-reporter
+                    - img [ref=e406]
+                  - generic [ref=e408]: App
+                - paragraph [ref=e409]: See your test and style results without leaving GitHub. Works with any CI service. Supports JUnit, Checkstyle, and more
+            - generic [ref=e410]:
+              - img "Crowdin logo" [ref=e412]
+              - generic [ref=e413]:
+                - generic [ref=e414]:
+                  - heading "Crowdin" [level=3] [ref=e415]:
+                    - link "Crowdin" [ref=e416] [cursor=pointer]:
+                      - /url: /marketplace/crowdin
+                    - img [ref=e417]
+                  - generic [ref=e419]: App
+                - paragraph [ref=e420]: Agile localization for your projects
+            - generic [ref=e421]:
+              - img "PullRequest logo" [ref=e423]
+              - generic [ref=e424]:
+                - generic [ref=e425]:
+                  - heading "PullRequest" [level=3] [ref=e426]:
+                    - link "PullRequest" [ref=e427] [cursor=pointer]:
+                      - /url: /marketplace/pullrequest
+                    - img [ref=e428]
+                  - generic [ref=e430]: App
+                - paragraph [ref=e431]: Expert On-Demand Code Review as a Service
+  - contentinfo [ref=e432]:
+    - heading "Site-wide Links" [level=2] [ref=e433]
+    - generic [ref=e435]:
+      - generic [ref=e436]:
+        - link "Go to GitHub homepage" [ref=e437] [cursor=pointer]:
+          - /url: /
+          - img [ref=e438]
+        - heading "Subscribe to our developer newsletter" [level=3] [ref=e442]
+        - paragraph [ref=e443]: Get tips, technical guides, and best practices. Twice a month.
+        - link "Subscribe" [ref=e444] [cursor=pointer]:
+          - /url: https://github.com/newsletter
+      - navigation "Platform" [ref=e445]:
+        - heading "Platform" [level=3] [ref=e446]
+        - list [ref=e447]:
+          - listitem [ref=e448]:
+            - link "Features" [ref=e449] [cursor=pointer]:
+              - /url: /features
+          - listitem [ref=e450]:
+            - link "Enterprise" [ref=e451] [cursor=pointer]:
+              - /url: /enterprise
+          - listitem [ref=e452]:
+            - link "Copilot" [ref=e453] [cursor=pointer]:
+              - /url: /features/copilot
+          - listitem [ref=e454]:
+            - link "AI" [ref=e455] [cursor=pointer]:
+              - /url: /features/ai
+          - listitem [ref=e456]:
+            - link "Security" [ref=e457] [cursor=pointer]:
+              - /url: /security
+          - listitem [ref=e458]:
+            - link "Pricing" [ref=e459] [cursor=pointer]:
+              - /url: /pricing
+          - listitem [ref=e460]:
+            - link "Team" [ref=e461] [cursor=pointer]:
+              - /url: /team
+          - listitem [ref=e462]:
+            - link "Resources" [ref=e463] [cursor=pointer]:
+              - /url: https://resources.github.com
+          - listitem [ref=e464]:
+            - link "Roadmap" [ref=e465] [cursor=pointer]:
+              - /url: https://github.com/github/roadmap
+          - listitem [ref=e466]:
+            - link "Compare GitHub" [ref=e467] [cursor=pointer]:
+              - /url: /resources/articles/devops-tools-comparison
+      - navigation "Ecosystem" [ref=e468]:
+        - heading "Ecosystem" [level=3] [ref=e469]
+        - list [ref=e470]:
+          - listitem [ref=e471]:
+            - link "Developer API" [ref=e472] [cursor=pointer]:
+              - /url: https://docs.github.com/get-started/exploring-integrations/about-building-integrations
+          - listitem [ref=e473]:
+            - link "Partners" [ref=e474] [cursor=pointer]:
+              - /url: https://partner.github.com
+          - listitem [ref=e475]:
+            - link "Education" [ref=e476] [cursor=pointer]:
+              - /url: https://github.com/edu
+          - listitem [ref=e477]:
+            - link "GitHub CLI" [ref=e478] [cursor=pointer]:
+              - /url: https://cli.github.com
+          - listitem [ref=e479]:
+            - link "GitHub Desktop" [ref=e480] [cursor=pointer]:
+              - /url: https://desktop.github.com
+          - listitem [ref=e481]:
+            - link "GitHub Mobile" [ref=e482] [cursor=pointer]:
+              - /url: https://github.com/mobile
+          - listitem [ref=e483]:
+            - link "GitHub Marketplace" [ref=e484] [cursor=pointer]:
+              - /url: https://github.com/marketplace
+          - listitem [ref=e485]:
+            - link "MCP Registry" [ref=e486] [cursor=pointer]:
+              - /url: https://github.com/mcp
+      - navigation "Support" [ref=e487]:
+        - heading "Support" [level=3] [ref=e488]
+        - list [ref=e489]:
+          - listitem [ref=e490]:
+            - link "Docs" [ref=e491] [cursor=pointer]:
+              - /url: https://docs.github.com
+          - listitem [ref=e492]:
+            - link "Community Forum" [ref=e493] [cursor=pointer]:
+              - /url: https://github.community
+          - listitem [ref=e494]:
+            - link "Professional Services" [ref=e495] [cursor=pointer]:
+              - /url: https://services.github.com
+          - listitem [ref=e496]:
+            - link "Premium Support" [ref=e497] [cursor=pointer]:
+              - /url: /enterprise/premium-support
+          - listitem [ref=e498]:
+            - link "Skills" [ref=e499] [cursor=pointer]:
+              - /url: https://skills.github.com
+          - listitem [ref=e500]:
+            - link "Status" [ref=e501] [cursor=pointer]:
+              - /url: https://www.githubstatus.com
+          - listitem [ref=e502]:
+            - link "Contact GitHub" [ref=e503] [cursor=pointer]:
+              - /url: https://support.github.com?tags=dotcom-footer
+      - navigation "Company" [ref=e504]:
+        - heading "Company" [level=3] [ref=e505]
+        - list [ref=e506]:
+          - listitem [ref=e507]:
+            - link "About" [ref=e508] [cursor=pointer]:
+              - /url: https://github.com/about
+          - listitem [ref=e509]:
+            - link "Why GitHub" [ref=e510] [cursor=pointer]:
+              - /url: https://github.com/why-github
+          - listitem [ref=e511]:
+            - link "Customer stories" [ref=e512] [cursor=pointer]:
+              - /url: /customer-stories?type=enterprise
+          - listitem [ref=e513]:
+            - link "Blog" [ref=e514] [cursor=pointer]:
+              - /url: https://github.blog
+          - listitem [ref=e515]:
+            - link "The ReadME Project" [ref=e516] [cursor=pointer]:
+              - /url: /readme
+          - listitem [ref=e517]:
+            - link "Careers" [ref=e518] [cursor=pointer]:
+              - /url: https://github.careers
+          - listitem [ref=e519]:
+            - link "Newsroom" [ref=e520] [cursor=pointer]:
+              - /url: /newsroom
+          - listitem [ref=e521]:
+            - link "Inclusion" [ref=e522] [cursor=pointer]:
+              - /url: /about/diversity
+          - listitem [ref=e523]:
+            - link "Social Impact" [ref=e524] [cursor=pointer]:
+              - /url: https://socialimpact.github.com
+          - listitem [ref=e525]:
+            - link "Shop" [ref=e526] [cursor=pointer]:
+              - /url: https://shop.github.com
+    - generic [ref=e528]:
+      - navigation "Legal and Resource Links" [ref=e529]:
+        - list [ref=e530]:
+          - listitem [ref=e531]:
+            - text: ©
+            - time [ref=e532]: "2026"
+            - text: GitHub, Inc.
+          - listitem [ref=e533]:
+            - link "Terms" [ref=e534] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+          - listitem [ref=e535]:
+            - link "Privacy" [ref=e536] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+            - link "(Updated 02/2024) 02/2024" [ref=e537] [cursor=pointer]:
+              - /url: https://github.com/github/site-policy/pull/582
+              - text: (Updated 02/2024)
+              - time [ref=e538]: 02/2024
+          - listitem [ref=e539]:
+            - link "Sitemap" [ref=e540] [cursor=pointer]:
+              - /url: /sitemap
+          - listitem [ref=e541]:
+            - link "What is Git?" [ref=e542] [cursor=pointer]:
+              - /url: /git-guides
+          - listitem [ref=e543]:
+            - button "Manage cookies" [ref=e545] [cursor=pointer]
+          - listitem [ref=e546]:
+            - button "Do not share my personal information" [ref=e548] [cursor=pointer]
+      - navigation "GitHub's Social Media Links" [ref=e549]:
+        - list [ref=e550]:
+          - listitem [ref=e551]:
+            - link "GitHub on LinkedIn" [ref=e552] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/github
+              - img [ref=e553]
+              - generic [ref=e555]: GitHub on LinkedIn
+          - listitem [ref=e556]:
+            - link "GitHub on Instagram" [ref=e557] [cursor=pointer]:
+              - /url: https://www.instagram.com/github
+              - img [ref=e558]
+              - generic [ref=e560]: GitHub on Instagram
+          - listitem [ref=e561]:
+            - link "GitHub on YouTube" [ref=e562] [cursor=pointer]:
+              - /url: https://www.youtube.com/github
+              - img [ref=e563]
+              - generic [ref=e565]: GitHub on YouTube
+          - listitem [ref=e566]:
+            - link "GitHub on X" [ref=e567] [cursor=pointer]:
+              - /url: https://x.com/github
+              - img [ref=e568]
+              - generic [ref=e570]: GitHub on X
+          - listitem [ref=e571]:
+            - link "GitHub on TikTok" [ref=e572] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@github
+              - img [ref=e573]
+              - generic [ref=e575]: GitHub on TikTok
+          - listitem [ref=e576]:
+            - link "GitHub on Twitch" [ref=e577] [cursor=pointer]:
+              - /url: https://www.twitch.tv/github
+              - img [ref=e578]
+              - generic [ref=e580]: GitHub on Twitch
+          - listitem [ref=e581]:
+            - link "GitHub’s organization on GitHub" [ref=e582] [cursor=pointer]:
+              - /url: https://github.com/github
+              - img [ref=e583]
+              - generic [ref=e586]: GitHub’s organization on GitHub
+        - button "English - Select language" [ref=e589] [cursor=pointer]:
+          - generic [ref=e592]:
+            - img [ref=e593]
+            - text: English
+            - img [ref=e595]
