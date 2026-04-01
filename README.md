@@ -7,7 +7,7 @@ AI-powered React component generator with live preview.
 - Node.js 18+
 - npm
 
-## Setup
+## Setup testing strjj
 
 1. **Optional** Edit `.env` and add your Anthropic API key:
 
