@@ -1,3 +1,4 @@
+// Auth file has been updated by this comment
 "use client";
 
 import { useState, useEffect } from "react";
